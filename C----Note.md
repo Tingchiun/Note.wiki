@@ -1,9 +1,9 @@
 # Heap / Stack
-Heap: 
+# Heap: 
 1. stored in RAM
 2. C++ variable on the heap must be allocate in new or alloc and deallocte with delete or free manually 
 3. Responsible for memory leaks.
-Stack: 
+# Stack: 
 1. stored in RAM
 2. Variables created on the stack will go out of scope and automatically deallocate
 3. Store local data
