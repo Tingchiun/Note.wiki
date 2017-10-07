@@ -1,7 +1,7 @@
 # Heap / Stack
 ### Heap: 
 1. stored in RAM
-2. C++ variable on the heap must be allocate in new or alloc and deallocte with delete or free manually 
+2. C++ variable on the heap must be allocate in new or malloc and deallocte with delete or free manually 
 3. Responsible for memory leaks.
 ### Stack: 
 1. stored in RAM
