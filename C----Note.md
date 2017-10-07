@@ -1,11 +1,11 @@
 # Heap / Stack
 Heap: stored in RAM
-    : C++ variable on the heap must be allocate in new or alloc and deallocte with delete or free manually 
-    : Responsible for memory leaks.
+1.C++ variable on the heap must be allocate in new or alloc and deallocte with delete or free manually 
+2.Responsible for memory leaks.
 Stack: stored in RAM
-     : Variables created on the stack will go out of scope and automatically deallocate
-     : Store local data
-     : can have stack overflow when too much of the stack is used
+1. Variables created on the stack will go out of scope and automatically deallocate
+2. Store local data
+3. can have stack overflow when too much of the stack is used
 reference:https://stackoverflow.com/questions/79923/what-and-where-are-the-stack-and-heap
 # Smart Pointer
 automatic garbage collection
